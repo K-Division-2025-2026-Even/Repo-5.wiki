@@ -1,27 +1,3 @@
-
-body{
-font-family: Arial, sans-serif;
-background:#f5f5f5;
-}
-
-table{
-border-collapse: collapse;
-width: 100%;
-background: white;
-}
-
-th, td{
-border:1px solid #999;
-padding:8px;
-text-align:left;
-}
-
-th{
-background:#6c8ebf;
-color:white;
-}
-
-
 </head>
 
 <body>
