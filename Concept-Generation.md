@@ -476,6 +476,6 @@ html
 </body>
 </html>
  
+html
 
-
-
+![diagram 1 garland](https://github.com/user-attachments/assets/62112d90-c473-459f-908d-e770854881ac)
