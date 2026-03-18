@@ -86,6 +86,8 @@ onto twine or wire to produce garlands quickly.
 
 </body>
 </html>
+
+
 <img width="1536" height="1024" alt="garland machines" src="https://github.com/user-attachments/assets/967da638-8013-4608-b9a3-deb9b473a009" />
 <img width="1536" height="1024" alt="exo 18th march" src="https://github.com/user-attachments/assets/4ea27b8a-1542-4369-82cd-094e1828b55e" />
 
